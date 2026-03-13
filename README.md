@@ -12,17 +12,8 @@ Users can register, log in, view their account history, open new accounts, make 
 
 If you want to watch the project video you can visit my LinkedIn account:
 
-My LinkedIn Account [LinkedIn]( https://www.linkedin.com/feed/)
+My LinkedIn Account [LinkedIn]( https://www.linkedin.com)
 
-
-
-
-If you want to learn more about React and Redux, you can check out my article on React and Redux:
-
-React and Redux Article [My Article]( https://medium.com/@berkindundar2001/react-nedir-ve-react-redux-neden-%C3%B6nemlidir-4c846d7a5124)
-
-
-Feel free to ask if you have any further questions or need additional information!
 
 
 
@@ -91,8 +82,6 @@ Android Online Banking App: [Android Java Online Banking App]( https://github.co
 
 React, Redux, Thunk usage. JavaScript experiences. Communication with backend. CORS Policy Setting. MUI usage. Frontend web development. JWT and cookies.
   
-## Programmers
 
-- [@Berko01](https://github.com/Berko01) design and development.
 
   
